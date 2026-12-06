@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mvprods.github.io/sitemap.xml
